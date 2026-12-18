@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glam And Glow</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shopping.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="icon" type="ico" href="icon.ico">
+</head>
+<body>
+    <nav>
+       
+        <ul> 
+            <img src="IconRemovedBG.png" alt="not found" style="height: 50px; width: 100px;">
+<li><button><a href="index.html" class="navLinks">Home</a></button></li>
+<li><button><a href="shopping.html" class="navLinks">Shopping</a></button></li>
+<li><button><a href="help.html" class="navLinks">Help</a></button></li>
+<li><button><a href="about.html" class="navLinks">About</a></button></li>
+<li><button><a href="Admin.html" class="navLinks">Admin</a></button></li>
+
+    </ul>
+    <div id="themeDiv">
+    <label for="theme" class="navLinks">dark mode:
+    </label>
+    <input type="checkbox" id="theme" onclick="themeChangeS()">
+</div>
+</nav>
+<img src="IconRemovedBG.png" alt="not found" id="MainTitle">
+    <hr>
+    <img src="slogan.png" alt="not found" id="slogan">
+<div id="ItemsGroup">
+    <ul>
+    <li><div class="Item"><img src="Items/Perfume.png" alt=""><h1>Perfume : 100 LE</h1> <br> <br>
+        <button onclick="PAdd()">Add To Cart</button>
+        <button onclick="PMin()">Remove from Cart</button><h3 id="PerfumeAmount"></h3>
+    </div></li>
+
+    <li><div class="Item"><img src="Items/Cream.png" alt=""><h1>Cream : 100 LE</h1><br><br>
+        <button onclick="CAdd()">Add To Cart</button>
+        <button onclick="CMin()">Remove from Cart</button><h3 id="CreamAmount"></h3>
+    </div></li>
+
+    <li><div class="Item"><img src="Items/Lip Balm.png" alt=""><h1>Lip balm : 50 LE</h1><br><br>
+        <button onclick="LAdd()">Add To Cart</button>
+        <button onclick="LMin()">Remove from Cart</button><h3 id="LipAmount"></h3>
+    </div></li>
+
+    <li><div class="Item"><img src="Items/Perfume Oil.png" alt=""><h1>Perfume oil : 50 LE</h1><br><br>
+        <button onclick="OAdd()">Add To Cart</button>
+        <button onclick="OMin()">Remove from Cart</button><h3 id="OilAmount"></h3>
+    </div></li>
+
+    <li><div class="Item"><img src="Items/Tint.png" alt=""><h1>Tint : 50 LE</h1><br><br>
+        <button onclick="TAdd()">Add To Cart</button>
+        <button onclick="TMin()">Remove from Cart</button><h3 id="TintAmount"></h3>
+    </div></li>
+
+</ul>
+</div><form action="">
+<input type="text" placeholder="Your Name" id="customer_name">
+<textarea  id="Location" placeholder="pickup location" style="margin-left: 35px;" style="width: 255px; height: 56px;"></textarea>
+<textarea name="" id="message" placeholder="Message" style="margin-left: 35px;" style="width: 255px; height: 56px;"></textarea>
+<br>
+<button id="submit" onclick="PlaceOrder(event)" style="background-color: rgba(255, 255, 255, 0.429);">Place Order</button>
+</form>
+<br>
+<h1 id="Successful"></h1>
+<img src="Translucent Gold-Accented Floral Border.png" alt="." id="flowers">
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="scriptShared.js"></script>
+<script src="shopping.js"></script>
+</body>
