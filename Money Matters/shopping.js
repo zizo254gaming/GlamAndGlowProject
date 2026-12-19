@@ -60,6 +60,9 @@ let submit = document.getElementById("submit");
 let Successful = document.getElementById("Successful")
 
 function themeChangeS() {
+    for (let i = 0; i < h1s.length; i++) {
+    h1s[i].style.color = "white";
+}
     localStorage.setItem("theme", theme.checked ? "dark" : "light");
     if (theme.checked) {
         Successful.style="color:white"
@@ -85,6 +88,9 @@ function themeChangeS() {
         localStorage.setItem("theme", "dark");
     }
     else {
+        for (let i = 0; i < h1s.length; i++) {
+    h1s[i].style.color = "black";
+}
         document.body.style.backgroundColor = "white";
         Successful.style="color:black"
         document.querySelector("#ItemsGroup ul").style.color = "black";
