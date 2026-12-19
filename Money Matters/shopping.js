@@ -164,6 +164,95 @@ function PlaceOrder(event) {
 });
 }
 
+let cart = document.getElementById("cart")
+function Opencart(event){
+    event.preventDefault();
+
+cart.style="display: flex; position: fixed;"
+let Pcartimg = document.getElementById("Pcartimg")
+let Ccartimg = document.getElementById("Ccartimg")
+let Lcartimg = document.getElementById("Lcartimg")
+let Ocartimg = document.getElementById("Ocartimg")
+let Tcartimg = document.getElementById("Tcartimg")
+let PerfumeCartAmount = document.getElementById("PerfumeCartAmount");
+let CreamCartAmount = document.getElementById("CreamCartAmount");
+let LipCartAmount = document.getElementById("LipCartAmount");
+let OilCartAmount = document.getElementById("OilCartAmount");
+let TintCartAmount = document.getElementById("TintCartAmount");
+
+if(PerfumeAmount > 0){
+        document.getElementById("PerfumeCart").style = "display: flex; border: solid; border-radius: 10px";
+Pcartimg.style="display: flex;width: 30%;height:30%"
+PerfumeCartAmount.innerHTML=`amount: ${PerfumeAmount}`
+}
+else{
+document.getElementById("PerfumeCart").style = "display: none; border: solid; border-radius: 10px";
+}
+if(CreamAmount > 0){
+        document.getElementById("CreamCart").style = "display: flex; border: solid; border-radius: 10px";
+Ccartimg.style="display: flex;width: 30%;height:30%"
+CreamCartAmount.innerHTML=`amount: ${CreamAmount}`
+}
+else{
+document.getElementById("CreamCart").style = "display: none; border: solid; border-radius: 10px";
+}
+if(LipAmount > 0){
+        document.getElementById("LipCart").style = "display: flex; border: solid; border-radius: 10px";
+Lcartimg.style="display: flex;height:40%"
+LipCartAmount.innerHTML=`amount: ${LipAmount}`
+}
+else{
+document.getElementById("LipCart").style = "display: none; border: solid; border-radius: 10px";
+}
+if(OilAmount > 0){
+        document.getElementById("OilCart").style = "display: flex; border: solid; border-radius: 10px";
+Ocartimg.style="display: flex;height:40%"
+OilCartAmount.innerHTML=`amount: ${OilAmount}`
+}
+else{
+document.getElementById("OilCart").style = "display: none; border: solid; border-radius: 10px";
+}
+if(TintAmount > 0){
+        document.getElementById("TintCart").style = "display: flex; border: solid; border-radius: 10px";
+Tcartimg.style="display: flex;height:40%"
+TintCartAmount.innerHTML=`amount: ${TintAmount}`
+}
+else{
+document.getElementById("TintCart").style = "display: none; border: solid; border-radius: 10px";
+}
+
+
+let count = 0;
+
+if (PerfumeAmount > 0) count++;
+if (CreamAmount > 0) count++;
+if (LipAmount > 0) count++;
+if (OilAmount > 0) count++;
+if (TintAmount > 0) count++;
+
+document.getElementById("scrollfixer").style.display =
+    count >= 4 ? "block" : "none";
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+function Close(){
+cart.style="display: none;"
+}
 
 theme.checked = localStorage.getItem("theme") === "dark";
 themeChangeS();
+
