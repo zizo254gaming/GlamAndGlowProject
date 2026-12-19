@@ -58,15 +58,67 @@
     </div></li>
 
 </ul>
-</div><form action="">
+</div>
+<hr><br>
+<form action="">
 <input type="text" placeholder="Your Name" id="customer_name">
 <textarea  id="Location" placeholder="pickup location" style="margin-left: 35px;" style="width: 255px; height: 56px;"></textarea>
 <textarea name="" id="message" placeholder="Message" style="margin-left: 35px;" style="width: 255px; height: 56px;"></textarea>
 <br>
-<button id="submit" onclick="PlaceOrder(event)" style="background-color: rgba(255, 255, 255, 0.429);">Place Order</button>
+<button id="submit"type="button" onclick="Opencart(event)" style="background-color: rgba(255, 255, 255, 0.429);">Open cart</button>
 </form>
 <br>
-<h1 id="Successful"></h1>
+
+<div id="cart" style=" z-index: 5; display: none;">
+    <div id="scrollfixer"><br><br><br><br><br><br><br><br><br><br></div>
+    <button id="close" onclick="Close()" style="margin-right: auto;">X</button>
+    <h1>Cart</h1>
+    
+    <div class="CartItem" style="display: none;" id="PerfumeCart">
+        <img src="Items/Perfume.png" alt="" id="Pcartimg" style="width: 50px; height: 50px;">
+        <h2 id="Perfume">Perfume</h2><h3 id="PerfumeCartAmount" style="margin-top: auto;"></h3><button onclick="PAdd();Opencart(event)" style="height: 50%;">Add To Cart</button>
+   <button onclick="PMin();Opencart(event) " style="height: 50%;">Remove from Cart</button>
+    </div>
+   
+    <div class="CartItem" style="display: none;" id="CreamCart">
+        <img src="Items/Cream.png" alt="" id="Ccartimg" id="CreamImg">
+        <h2 id="Cream">Cream</h2>
+        <h3 id="CreamCartAmount" style="margin-top: auto;"></h3>
+        <button onclick="CAdd();Opencart(event)" style="height: 50%;">Add To Cart</button>
+
+        <button onclick="CMin();Opencart(event)" style="height: 50%;">Remove from Cart</button>
+    </div>
+
+    <div class="CartItem" style="display: none;" id="LipCart">
+        <img src="Items/Lip Balm.png" alt="" id="Lcartimg">
+        <h2 id="Lip">Lip Balm</h2>
+        <h3 id="LipCartAmount" style="margin-top: auto;"></h3>
+        <button onclick="LAdd();Opencart(event)" style="height: 50%;">Add To Cart</button>
+
+        <button onclick="LMin();Opencart(event)" style="height: 50%;">Remove from Cart</button>
+    </div>
+
+    <div class="CartItem" style="display: none;" id="OilCart">
+        <img src="Items/Perfume Oil.png" alt="" id="Ocartimg">
+        <h2 id="Oil">Perfume Oil</h2>
+        <h3 id="OilCartAmount" style="margin-top: auto;"></h3>
+        <button onclick="OAdd();Opencart(event)" style="height: 50%;">Add To Cart</button>
+
+        <button onclick="OMin();Opencart(event)" style="height: 50%;">Remove from Cart</button>
+    </div>
+
+    <div class="CartItem" style="display: none;" id="TintCart">
+        <img src="Items/Tint.png" alt="" id="Tcartimg">
+        <h2 id="Tint">Tint</h2>
+        <h3 id="TintCartAmount" style="margin-top: auto;"></h3>
+        <button onclick="TAdd();Opencart(event)" style="height: 50%;">Add To Cart</button>
+
+        <button onclick="TMin();Opencart(event)" style="height: 50%;">Remove from Cart</button>
+    </div>
+    <hr>
+    <br>
+    <button onclick="PlaceOrder(event)">Place Order</button><h1 id="Successful"></h1>
+</div>
 <img src="Translucent Gold-Accented Floral Border.png" alt="." id="flowers">
 
 
